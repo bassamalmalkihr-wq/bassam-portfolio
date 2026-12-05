@@ -1,0 +1,2885 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091321">
+  <meta name="color-scheme" content="dark">
+
+  <title>بسام المالكي | عمليات الموارد البشرية</title>
+
+  <meta
+    name="description"
+    content="بسام المالكي، متخصص في عمليات الموارد البشرية وعلاقات الموظفين. الخبرات والمشاريع والسيرة الذاتية والشهادات."
+  >
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="بسام المالكي | Bassam Almalki">
+  <meta property="og:image" content="assets/portfolio-cover.jpg">
+  <meta
+    property="og:description"
+    content="HR Operations · Employee Relations · Government Relations"
+  >
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #091321;
+      --surface: #101f31;
+      --text: #f0f3f8;
+      --muted: #b4c1d1;
+      --gold: #e5c58c;
+      --border: #2b3d53;
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.85 "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.4;
+    }
+
+    a {
+      color: inherit;
+      text-underline-offset: .3em;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    button,
+    summary,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 5px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .wrap {
+      width: min(1160px, calc(100% - 64px));
+      margin-inline: auto;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip {
+      position: fixed;
+      top: -100px;
+      inset-inline-start: 16px;
+      z-index: 100;
+      padding: 10px 20px;
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+    .skip:focus {
+      top: 12px;
+    }
+
+    /* HEADER */
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(9, 19, 33, .97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(16px);
+    }
+
+    .bar {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 24px;
+      align-items: center;
+      min-height: 88px;
+      padding-block: 14px;
+    }
+
+    .brand {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--gold);
+      font: 26px Georgia, serif;
+      text-decoration: none;
+    }
+
+    nav,
+    .toolbar,
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav {
+      justify-content: center;
+      gap: 24px;
+    }
+
+    nav a {
+      padding-block: 8px;
+      font-size: 15px;
+      text-decoration: none;
+    }
+
+    /* BUTTONS */
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 9px 20px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--text);
+      font-weight: 650;
+      line-height: 1.6;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color .2s, background .2s;
+    }
+
+    .btn:hover {
+      border-color: var(--gold);
+      background: #1b2d42;
+      text-decoration: none;
+    }
+
+    .btn.primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #101c2b;
+    }
+
+    .btn.primary:hover {
+      background: #f0d6a5;
+    }
+
+    .btn.small {
+      min-height: 44px;
+      padding: 8px 14px;
+      font-size: 14px;
+    }
+
+    .btn:disabled {
+      opacity: .7;
+      cursor: default;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: radial-gradient(
+        ellipse at 15% 0%,
+        #142b42 0,
+        transparent 65%
+      );
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns:
+        minmax(0, 1.35fr)
+        minmax(0, .9fr);
+      align-items: center;
+      gap: 60px;
+      padding-block: 50px 42px;
+    }
+
+    .eyebrow {
+      margin-bottom: 10px;
+      color: var(--gold);
+      font-size: 15px;
+    }
+
+    h1 {
+      font-size: clamp(44px, 5.5vw, 72px);
+      font-weight: 750;
+      letter-spacing: -.025em;
+    }
+
+    .role {
+      min-height: 2.8em;
+      margin-block: 8px 14px;
+      color: var(--gold);
+      font-size: clamp(20px, 2.3vw, 27px);
+    }
+
+    .typing-caret {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      margin-inline-start: 4px;
+      vertical-align: -.1em;
+      background: var(--gold);
+      animation: caret-blink 1s steps(1) 4;
+    }
+
+    @keyframes caret-blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .intro {
+      max-width: 660px;
+      color: var(--muted);
+    }
+
+    .hero .buttons {
+      margin-top: 24px;
+    }
+
+    /* DOCUMENT PANEL */
+
+    .document-panel {
+      padding: 26px;
+      border: 1px solid #455064;
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, #172b40, #0f1c2c);
+      box-shadow: 0 24px 70px #0003;
+    }
+
+    .document-panel h2 {
+      margin-bottom: 16px;
+      font-size: 23px;
+    }
+
+    .document-row {
+      padding-block: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .document-row:first-of-type {
+      padding-top: 0;
+      border: 0;
+    }
+
+    .document-row:last-child {
+      padding-bottom: 0;
+    }
+
+    .document-row strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .document-row a:not(.btn) {
+      color: var(--gold);
+      font-size: 15px;
+    }
+
+    /* STATISTICS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .stat {
+      padding: 20px 24px;
+      border-inline-start: 1px solid var(--border);
+    }
+
+    .stat:first-child {
+      border: 0;
+    }
+
+    .stat b {
+      display: block;
+      direction: ltr;
+      color: var(--gold);
+      font: 600 35px/1.2 "Segoe UI", Arial, sans-serif;
+      text-align: start;
+    }
+
+    html[dir="rtl"] .stat b {
+      text-align: right;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* MOVING PROJECT STRIP */
+
+    .ticker-shell {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 20px;
+    }
+
+    .ticker-window {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      direction: ltr;
+      border-block: 1px solid var(--border);
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      direction: ltr;
+      animation: project-ticker 45s linear infinite;
+    }
+
+    .ticker-group {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin: 0;
+      padding: 12px 28px 12px 0;
+      list-style: none;
+    }
+
+    .ticker-group li {
+      direction: rtl;
+      unicode-bidi: isolate;
+      white-space: nowrap;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    html[dir="ltr"] .ticker-group li {
+      direction: ltr;
+    }
+
+    .ticker-group li::after {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      margin-inline-start: 28px;
+      border-radius: 50%;
+      background: var(--gold);
+      vertical-align: middle;
+    }
+
+    @keyframes project-ticker {
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .ticker-window:hover .ticker-track,
+    .ticker-window:focus-within .ticker-track {
+      animation-play-state: paused;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding-block: 58px;
+      scroll-margin-top: 112px;
+    }
+
+    section + section {
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      margin-bottom: 24px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 3.2vw, 38px);
+    }
+
+    .section-heading p {
+      max-width: 750px;
+      margin-top: 6px;
+      color: var(--muted);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 22px;
+    }
+
+    .card {
+      min-width: 0;
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 23px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .outcome {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+      padding-bottom: 15px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .outcome b {
+      color: var(--gold);
+      font-size: 28px;
+    }
+
+    .outcome span {
+      font-size: 15px;
+    }
+
+    details {
+      margin-top: 16px;
+    }
+
+    summary {
+      min-height: 44px;
+      padding-block: 6px;
+      color: var(--gold);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    details p {
+      padding-top: 10px;
+    }
+
+    /* PROJECT PHOTOS */
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .project-card {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+
+    .project-card img {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-card figcaption {
+      padding: 14px;
+    }
+
+    .project-card h3 {
+      font-size: 17px;
+    }
+
+    .project-card small {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* HR TOOLS */
+
+    .tool {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .preview {
+      margin: 20px 0 0;
+      padding: 12px;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #e6ebef;
+    }
+
+    .preview img {
+      display: block;
+      width: 100%;
+      height: 225px;
+      object-fit: contain;
+    }
+
+    .tool .buttons {
+      margin-top: 20px;
+    }
+
+    .note {
+      margin-top: 12px !important;
+      font-size: 14px;
+    }
+
+    .flow {
+      display: grid;
+      gap: 10px;
+      min-height: 249px;
+      margin: 20px 0 0;
+      padding: 18px;
+      border: 1px solid #385068;
+      border-radius: 12px;
+      background: #0b1828;
+      list-style: none;
+    }
+
+    .flow li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+    }
+
+    .flow strong {
+      color: var(--gold);
+      font-size: 16px;
+    }
+
+    .flow span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .recording {
+      display: block;
+      width: 100%;
+      margin-top: 12px;
+      border-radius: 10px;
+    }
+
+    /* EMPLOYEE LIFECYCLE */
+
+    .lifecycle-layout {
+      display: grid;
+      grid-template-columns:
+        minmax(300px, .85fr)
+        minmax(0, 1.15fr);
+      align-items: center;
+      gap: 32px;
+    }
+
+    .orbit-stage {
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      min-height: 360px;
+      padding: 32px 0;
+    }
+
+    .orbit {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      --orbit-radius: 112px;
+    }
+
+    .orbit::before,
+    .orbit::after {
+      content: "";
+      position: absolute;
+      inset: 12%;
+      border: 1px dashed #49617c;
+      border-radius: 50%;
+    }
+
+    .orbit::after {
+      inset: 32%;
+      border-style: solid;
+      border-color: #334b66;
+    }
+
+    .orbit-ring {
+      position: absolute;
+      inset: 0;
+      animation: orbit-spin 55s linear infinite;
+    }
+
+    .orbit-node {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      transform:
+        rotate(var(--angle))
+        translateX(var(--orbit-radius));
+    }
+
+    .orbit-node span {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: block;
+      width: 94px;
+      padding: 6px;
+      border: 1px solid #a88d5f;
+      border-radius: 10px;
+      background: #12263b;
+      color: var(--gold);
+      font-size: 14px;
+      line-height: 1.6;
+      text-align: center;
+      transform:
+        translate(-50%, -50%)
+        rotate(calc(-1 * var(--angle)));
+      animation: orbit-label 55s linear infinite;
+    }
+
+    .orbit-center {
+      position: absolute;
+      inset: 36%;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      background: radial-gradient(circle, #233c55, #0d1d30);
+      color: var(--gold);
+    }
+
+    .orbit-center strong {
+      font: 36px Georgia, serif;
+    }
+
+    @keyframes orbit-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes orbit-label {
+      to {
+        transform:
+          translate(-50%, -50%)
+          rotate(calc(-1 * var(--angle) - 360deg));
+      }
+    }
+
+    .lifecycle-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .lifecycle-list li {
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .lifecycle-list h3 {
+      color: var(--gold);
+      font-size: 18px;
+    }
+
+    .lifecycle-list p {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-layout {
+      display: grid;
+      grid-template-columns: .6fr 1.4fr;
+      gap: 50px;
+    }
+
+    .experience-layout .section-heading {
+      margin-bottom: 0;
+    }
+
+    .timeline {
+      padding-inline-start: 28px;
+      border-inline-start: 1px solid #52617a;
+    }
+
+    .job {
+      position: relative;
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .job:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .job::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: -34px;
+      top: 10px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .job .date {
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    .job h3 {
+      margin-top: 3px;
+      font-size: 22px;
+    }
+
+    .job .position {
+      margin-block: 2px 9px;
+      color: var(--text);
+    }
+
+    .job p {
+      color: var(--muted);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .skills span {
+      padding: 5px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* EDUCATION AND CERTIFICATES */
+
+    .qualifications {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 22px;
+    }
+
+    .qualification {
+      padding: 18px 22px;
+      border-inline-start: 3px solid var(--gold);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    .qualification h3 {
+      font-size: 21px;
+    }
+
+    .qualification p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .documents {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .certificate {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .certificate h3 {
+      font-size: 17px;
+    }
+
+    .certificate small {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .certificate a {
+      flex-shrink: 0;
+    }
+
+    /* CONTACT */
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 28px;
+      padding: 36px;
+      border: 1px solid #52617a;
+      border-radius: var(--radius);
+      background: linear-gradient(130deg, #183047, #101e31);
+    }
+
+    .contact-card h2 {
+      font-size: 34px;
+    }
+
+    .contact-card p {
+      max-width: 660px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--gold);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card .buttons {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    footer {
+      padding: 0 24px 28px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    noscript p {
+      padding: 18px;
+      background: #172c43;
+      text-align: center;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 1000px) {
+      .hero-grid {
+        gap: 28px;
+      }
+
+      nav {
+        gap: 16px;
+      }
+
+      .bar {
+        gap: 18px;
+      }
+
+      .wrap {
+        width: calc(100% - 48px);
+      }
+
+      .experience-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .document-panel {
+        padding: 22px;
+      }
+
+      .project-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 740px) {
+      body {
+        font-size: 16px;
+      }
+
+      .wrap {
+        width: calc(100% - 32px);
+      }
+
+      .bar {
+        grid-template-columns: auto 1fr;
+        gap: 10px;
+        padding-block: 12px 8px;
+      }
+
+      .toolbar {
+        justify-content: flex-end;
+        gap: 8px;
+      }
+
+      nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 14px;
+      }
+
+      .brand {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding-block: 32px 26px;
+      }
+
+      .hero .buttons .btn {
+        flex: 1 1 auto;
+      }
+
+      h1 {
+        font-size: clamp(41px, 10vw, 58px);
+      }
+
+      .role {
+        min-height: 3.3em;
+        font-size: 22px;
+      }
+
+      .document-panel {
+        padding: 20px;
+      }
+
+      .document-row {
+        padding-block: 12px;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .stat {
+        padding: 18px;
+      }
+
+      .stat:nth-child(3) {
+        border-inline-start: 0;
+      }
+
+      .stat:nth-child(n+3) {
+        border-top: 1px solid var(--border);
+      }
+
+      .stat:last-child {
+        grid-column: 1 / -1;
+        border-inline-start: 0;
+      }
+
+      .stat b {
+        font-size: 31px;
+      }
+
+      section {
+        padding-block: 38px;
+        scroll-margin-top: 140px;
+      }
+
+      .two-col,
+      .documents,
+      .qualifications {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 22px;
+      }
+
+      .card h3 {
+        font-size: 22px;
+      }
+
+      .lifecycle-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+      }
+
+      .orbit-stage {
+        min-height: 300px;
+        padding: 20px 0;
+      }
+
+      .orbit {
+        width: 260px;
+        height: 260px;
+        --orbit-radius: 90px;
+      }
+
+      .orbit-node span {
+        width: 88px;
+      }
+
+      .project-gallery {
+        gap: 12px;
+      }
+
+      .project-card figcaption {
+        padding: 12px;
+      }
+
+      .contact-card {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 24px;
+      }
+
+      .contact-card .buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .contact-card .buttons a {
+        flex: 1;
+      }
+
+      .certificate {
+        gap: 10px;
+        padding: 16px;
+      }
+
+      .certificate h3 {
+        font-size: 16px;
+      }
+
+      .certificate a {
+        padding-inline: 12px;
+        font-size: 14px;
+      }
+
+      .timeline {
+        padding-inline-start: 24px;
+      }
+
+      .job::before {
+        inset-inline-start: -30px;
+      }
+    }
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+
+      .ticker-track,
+      .orbit-ring,
+      .orbit-node span,
+      .typing-caret {
+        animation: none;
+      }
+
+      .ticker-window {
+        overflow-x: auto;
+        scrollbar-width: thin;
+      }
+
+      .ticker-group[aria-hidden] {
+        display: none;
+      }
+    }
+
+    /* PRINT */
+
+    @media print {
+      @page {
+        margin: 15mm;
+      }
+
+      body {
+        background: #fff;
+        color: #102031;
+        font: 11pt/1.6 Arial, sans-serif;
+      }
+
+      .site-header,
+      .skip,
+      .document-panel,
+      .buttons,
+      .preview,
+      .flow,
+      .documents,
+      .recording-demo,
+      .ticker-shell,
+      #journey,
+      #projects,
+      .typing-caret,
+      footer {
+        display: none !important;
+      }
+
+      .wrap {
+        width: 100%;
+      }
+
+      .hero {
+        background: none;
+      }
+
+      .hero-grid {
+        display: block;
+        padding-block: 0 20px;
+      }
+
+      h1 {
+        font-size: 28pt;
+      }
+
+      .role {
+        min-height: 0;
+      }
+
+      .role .sr-only {
+        position: static;
+        clip-path: none;
+        white-space: normal;
+      }
+
+      #typed-role {
+        display: none;
+      }
+
+      .role,
+      .eyebrow,
+      .label,
+      .job .date,
+      .outcome b {
+        color: #59401c;
+      }
+
+      .intro,
+      .card p,
+      .job p,
+      .stat span,
+      .contact-card p,
+      .qualification p {
+        color: #243649;
+      }
+
+      .stats,
+      .card,
+      .qualification,
+      .contact-card {
+        background: #fff;
+        border-color: #aaa;
+      }
+
+      section {
+        padding-block: 20px;
+      }
+
+      h2,
+      .section-heading h2 {
+        font-size: 20pt;
+      }
+
+      .two-col,
+      .experience-layout {
+        display: block;
+      }
+
+      .card,
+      .job,
+      .qualification {
+        break-inside: avoid;
+        margin-bottom: 15px;
+        padding: 14px;
+      }
+
+      details summary {
+        color: #59401c;
+      }
+
+      .timeline {
+        border-color: #aaa;
+      }
+
+      .contact-card {
+        display: block;
+        padding: 12px;
+      }
+
+      .contact-email {
+        color: #243649;
+      }
+
+      .job .position {
+        color: #102031;
+      }
+
+      .stat b {
+        color: #59401c;
+        font-size: 22pt;
+      }
+
+      .skills {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main" data-en="Skip to content">
+    انتقل إلى المحتوى
+  </a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#main" aria-label="Bassam Almalki">
+        BA
+      </a>
+
+      <nav
+        aria-label="التنقل الرئيسي"
+        data-aria-en="Main navigation"
+      >
+        <a href="#work" data-en="Selected work">أعمالي</a>
+        <a href="#projects" data-en="Projects">المشاريع</a>
+        <a href="#experience" data-en="Experience">خبرتي</a>
+        <a href="#credentials" data-en="Credentials">الشهادات</a>
+        <a href="#contact" data-en="Contact">تواصل</a>
+      </nav>
+
+      <div class="toolbar">
+        <button
+          class="btn small"
+          id="language"
+          type="button"
+          lang="en"
+          aria-label="Switch to English"
+        >
+          English
+        </button>
+
+        <a
+          class="btn small primary"
+          href="assets/Bassam-CV-AR.pdf"
+          data-file="assets/Bassam-CV-AR.pdf"
+          data-cv
+          download="Bassam-CV-AR.pdf"
+          data-en="Download CV"
+        >
+          تحميل السيرة
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p
+            class="eyebrow"
+            data-en="Human Resources · Saudi Arabia"
+          >
+            الموارد البشرية · المملكة العربية السعودية
+          </p>
+
+          <h1 data-en="Bassam Ali Almalki">
+            بسام المالكي
+          </h1>
+
+          <p class="role">
+            <span
+              class="sr-only"
+              data-en="HR Operations &amp; Employee Relations"
+            >
+              عمليات الموارد البشرية وعلاقات الموظفين
+            </span>
+
+            <span id="typed-role" aria-hidden="true">
+              عمليات الموارد البشرية وعلاقات الموظفين
+            </span>
+
+            <span class="typing-caret" aria-hidden="true"></span>
+          </p>
+
+          <p
+            class="intro"
+            data-en="Over four years of experience in HR. Supported more than 300 employees across six projects, covering contracts, onboarding, employee relations and government transactions."
+          >
+            بخبرة تزيد على أربع سنوات في الموارد البشرية. تابعت شؤون أكثر من
+            300 موظف عبر ستة مشاريع، تشمل العقود وإجراءات المباشرة وعلاقات
+            الموظفين والمعاملات الحكومية.
+          </p>
+
+          <div class="buttons">
+            <a
+              class="btn primary"
+              href="assets/Bassam-CV-AR.pdf"
+              data-file="assets/Bassam-CV-AR.pdf"
+              data-cv
+              download="Bassam-CV-AR.pdf"
+              data-en="Download my CV"
+            >
+              تحميل السيرة الذاتية
+            </a>
+
+            <a
+              class="btn"
+              href="#contact"
+              data-en="Get in touch"
+            >
+              تواصل معي
+            </a>
+          </div>
+        </div>
+
+        <aside
+          class="document-panel"
+          aria-labelledby="file-heading"
+        >
+          <h2
+            id="file-heading"
+            data-en="CV, credentials &amp; work"
+          >
+            السيرة والمؤهلات والأعمال
+          </h2>
+
+          <div class="document-row">
+            <strong data-en="Curriculum vitae">
+              السيرة الذاتية
+            </strong>
+
+            <div class="buttons">
+              <a
+                class="btn small"
+                href="assets/Bassam-CV-AR.pdf"
+                data-file="assets/Bassam-CV-AR.pdf"
+                download="Bassam-CV-AR.pdf"
+                lang="ar"
+              >
+                العربية · PDF
+              </a>
+
+              <a
+                class="btn small"
+                href="assets/Bassam-CV-EN.pdf"
+                data-file="assets/Bassam-CV-EN.pdf"
+                download="Bassam-CV-EN.pdf"
+                lang="en"
+              >
+                English · PDF
+              </a>
+            </div>
+          </div>
+
+          <div class="document-row">
+            <strong data-en="HR dashboard">
+              لوحة مؤشرات الموارد البشرية
+            </strong>
+
+            <a
+              href="assets/HR-Dashboard-Demo.xlsx"
+              data-file="assets/HR-Dashboard-Demo.xlsx"
+              download="HR-Dashboard-Demo.xlsx"
+              data-en="Download the Excel demo"
+            >
+              تحميل نموذج Excel
+            </a>
+          </div>
+
+          <div class="document-row">
+            <a
+              href="#credentials"
+              data-en="View qualifications and supporting certificates"
+            >
+              الاطلاع على المؤهلات والشهادات
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- STATISTICS -->
+
+    <div
+      class="wrap stats"
+      aria-label="نطاق الخبرة"
+      data-aria-en="Experience in numbers"
+    >
+      <div class="stat">
+        <b>8</b>
+        <span data-en="Years of overall experience">
+          سنوات خبرة عملية
+        </span>
+      </div>
+
+      <div class="stat">
+        <b>4+</b>
+        <span data-en="Years of HR experience">
+          سنوات في الموارد البشرية
+        </span>
+      </div>
+
+      <div class="stat">
+        <b>300+</b>
+        <span data-en="Employees across six projects">
+          موظف عبر ستة مشاريع
+        </span>
+      </div>
+
+      <div class="stat">
+        <b>250+</b>
+        <span data-en="Contracts and renewals via Qiwa">
+          عقد وتجديد عبر قوى
+        </span>
+      </div>
+
+      <div class="stat">
+        <b>800</b>
+        <span data-en="Supplier workers coordinated">
+          عامل نسّقت وصولهم مع الموردين
+        </span>
+      </div>
+    </div>
+
+    <!-- MOVING PROJECT STRIP -->
+
+    <div class="ticker-shell wrap">
+      <div
+        class="ticker-window"
+        tabindex="0"
+        aria-label="المشاريع والإنجازات"
+        data-aria-en="Projects and achievements"
+      >
+        <div class="ticker-track">
+          <ul class="ticker-group">
+            <li data-en="KAFD">كافد</li>
+            <li data-en="AMAALA">أمالا</li>
+
+            <li data-en="New Jazan International Airport">
+              مطار جازان الدولي الجديد
+            </li>
+
+            <li data-en="King Faisal Specialist Hospital · Jeddah">
+              مستشفى الملك فيصل التخصصي بجدة
+            </li>
+
+            <li data-en="Qiddiya">القدية</li>
+            <li data-en="Aqua Raffles">أكوا رافلز</li>
+
+            <li data-en="Over 250 contracts and renewals">
+              أكثر من 250 عقدًا وتجديدًا
+            </li>
+
+            <li data-en="Accommodation furnished in two weeks">
+              تجهيز السكن خلال أسبوعين
+            </li>
+
+            <li data-en="Coordinated the arrival of 800 supplier workers">
+              تنسيق وصول 800 عامل من موردي العمالة
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACHIEVEMENTS -->
+
+    <section class="wrap" id="work">
+      <div class="section-heading">
+        <h2 data-en="Selected work">
+          من واقع عملي
+        </h2>
+
+        <p
+          data-en="Practical examples of employee support and coordination with project teams and management."
+        >
+          مواقف عملية في شؤون الموظفين والتنسيق مع فرق المشاريع والإدارة.
+        </p>
+      </div>
+
+      <div class="two-col">
+
+        <!-- AMAALA -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Employee welfare · AMAALA"
+          >
+            شؤون الموظفين · أمالا
+          </span>
+
+          <div class="outcome">
+            <b data-en="2 weeks">أسبوعان</b>
+            <span data-en="To furnish the accommodation">
+              لتجهيز السكن
+            </span>
+          </div>
+
+          <h3
+            data-en="Resolving a housing shortage after joining AMAALA"
+          >
+            معالجة نقص الأثاث بعد مباشرتي في أمالا
+          </h3>
+
+          <p
+            data-en="After transferring to AMAALA, I noticed missing furniture in the accommodation and employee dissatisfaction. I raised the issue with project management and the HR Manager and obtained approval to follow it through."
+          >
+            بعد نقلي ومباشرتي في أمالا، لاحظت نقص الأثاث في السكن واستياء الموظفين.
+            تواصلت مع إدارة المشروع ومدير الموارد البشرية، وحصلت على الموافقة
+            لمتابعة المشكلة حتى تجهيز السكن.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="Management was under pressure, with some procedures delayed. I recorded the needs of the rooms and shared facilities, then travelled from Tabuk to Riyadh to follow up on procurement in person."
+            >
+              كانت الإدارة تواجه ضغطًا وتأخيرًا في بعض الإجراءات. حصرت احتياجات
+              الغرف والمرافق وسجّلت النواقص، ثم سافرت من تبوك إلى الرياض
+              لمتابعة التوريد مباشرة.
+            </p>
+
+            <p
+              data-en="I obtained quotations, followed up on purchasing approvals and coordinated four truckloads of furniture to the site. I then oversaw distribution and installation. Furnishing was completed in about two weeks, improving living conditions and employee comfort."
+            >
+              جمعت عروض الأسعار وتابعت الموافقات والشراء، ونسّقت نقل الأثاث
+              على أربع شاحنات إلى الموقع. بعد وصوله أشرفت على توزيعه وتركيبه،
+              واكتمل التجهيز خلال نحو أسبوعين، وتحسّنت ظروف السكن وارتياح الموظفين.
+            </p>
+          </details>
+        </article>
+
+        <!-- RETENTION -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Employee relations · Retention"
+          >
+            علاقات الموظفين · الاحتفاظ بالكفاءات
+          </span>
+
+          <div class="outcome">
+            <b data-en="Resignation withdrawn">
+              سحب الاستقالة
+            </b>
+
+            <span data-en="Following an agreed salary review">
+              بعد الاتفاق على مراجعة الراتب
+            </span>
+          </div>
+
+          <h3
+            data-en="Retaining an employee who was determined to leave"
+          >
+            إقناع موظف بالاستمرار بعد تمسّكه بالاستقالة
+          </h3>
+
+          <p
+            data-en="A quality control employee remained determined to resign despite project management’s efforts to retain him. I discussed the project’s need with my manager and the Operations Manager and asked for the opportunity to speak with him."
+          >
+            كان موظف في الجودة مصرًّا على استقالته رغم محاولات إدارة المشروع
+            لإقناعه بالاستمرار. ناقشت احتياج المشروع مع مديري ومدير العمليات،
+            وطلبت فرصة للتحدث معه والوصول إلى حل مناسب.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="I discussed his reasons for leaving and persuaded him to stay on the basis of a salary review. I prepared the request and followed it through with Operations and HR until management approved the review, and the employee stayed."
+            >
+              تحدثت مع الموظف لفهم أسباب قراره، وتمكّنت من إقناعه بالاستمرار
+              مقابل مراجعة راتبه. جهّزت الطلب وتابعت إجراءاته مع العمليات
+              والموارد البشرية حتى اعتمدت الإدارة المراجعة،
+              واستمر الموظف في عمله.
+            </p>
+          </details>
+        </article>
+
+        <!-- CONTRACTOR CLAIM -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Claims review · Contractor coordination"
+          >
+            مراجعة المطالبات · التنسيق مع المقاولين
+          </span>
+
+          <div class="outcome">
+            <b data-en="Formally closed">إغلاق رسمي</b>
+            <span data-en="Based on documented evidence">
+              بقرار موثّق
+            </span>
+          </div>
+
+          <h3
+            data-en="Closing a contractor claim following evidence review"
+          >
+            إغلاق مطالبة مقاول بعد مراجعة المستندات
+          </h3>
+
+          <p
+            data-en="Helped resolve a contractor claim for additional works through a joint committee, document review and site verification. The review ended with the claim being formally closed."
+          >
+            شاركت في معالجة مطالبة مقاول بأعمال إضافية، من خلال
+            لجنة مشتركة ومراجعة المستندات والتحقق الميداني من الأعمال.
+            انتهت المراجعة بإغلاق المطالبة رسميًا.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="Followed up on supporting records, discussed them with the parties involved and checked them against the completed works to support a documented resolution."
+            >
+              تابعت جمع المستندات ومناقشتها مع الأطراف المعنية، ومطابقتها
+              بالأعمال المنفّذة، حتى توضيح الوقائع والوصول إلى قرار موثّق
+              بشأن المطالبة.
+            </p>
+          </details>
+        </article>
+
+        <!-- SAUDIZATION -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Saudization · Compliance"
+          >
+            التوطين · الامتثال
+          </span>
+
+          <div class="outcome">
+            <b data-en="Follow-through">متابعة</b>
+
+            <span data-en="From identifying risk to taking action">
+              من رصد المخاطر إلى الإجراء
+            </span>
+          </div>
+
+          <h3
+            data-en="Escalating Saudization risks and following up on corrections"
+          >
+            رفع مخاطر التوطين ومتابعة التصحيح
+          </h3>
+
+          <p
+            data-en="Reviewed registered occupations and Saudization requirements and escalated compliance risks to management. Contributed to hiring a Saudi engineer and having an existing Saudi engineer counted, while preparing supporting records and objections."
+          >
+            راجعت بيانات المهن ومتطلبات التوطين ورفعت مخاطر الامتثال للإدارة.
+            ساهمت في تعيين مهندس سعودي ومتابعة احتساب مهندس سعودي قائم،
+            مع تجهيز المستندات والاعتراضات اللازمة.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="The follow-up included checking employee and occupation records, coordinating staffing and correction needs with management and preparing evidence to address compliance observations."
+            >
+              شملت المتابعة مراجعة بيانات الموظفين والمهن المسجّلة والتنسيق
+              مع الإدارة بشأن الاحتياج والتصحيح، وتجهيز ما يدعم معالجة
+              الملاحظات.
+            </p>
+          </details>
+        </article>
+
+        <!-- WORKFORCE COORDINATION -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Workforce coordination · Jazan Airport"
+          >
+            تنسيق القوى العاملة · مطار جازان
+          </span>
+
+          <div class="outcome">
+            <b>800</b>
+
+            <span data-en="Supplier workers">
+              عامل من موردي العمالة
+            </span>
+          </div>
+
+          <h3
+            data-en="Coordinating supplier workforce mobilization"
+          >
+            تنسيق وصول عمالة الموردين ومتطلبات الموقع
+          </h3>
+
+          <p
+            data-en="Coordinated with labour suppliers and project management on the arrival of approximately 800 workers, aligning site needs with accommodation, access permits and joining requirements."
+          >
+            نسّقت مع موردي العمالة وإدارة المشروع بشأن وصول نحو 800 عامل،
+            وربطت احتياج الموقع بترتيبات السكن وتصاريح الدخول ومتطلبات المباشرة.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="Followed workforce needs by trade, arrival and housing arrangements and site permits, maintaining coordination between suppliers and project teams."
+            >
+              تابعت الاحتياجات حسب المهن المطلوبة، وترتيبات استقبال العمالة
+              وتسكينها وتصاريحها، مع التنسيق المستمر بين الموردين وفرق المشروع.
+            </p>
+          </details>
+        </article>
+
+        <!-- RECORD ACCURACY -->
+
+        <article class="card case">
+          <span
+            class="label"
+            data-en="Data accuracy · Accommodation records"
+          >
+            دقة البيانات · سجلات السكن
+          </span>
+
+          <div class="outcome">
+            <b dir="ltr">80+</b>
+
+            <span data-en="Employees with corrected accommodation exit records">
+              موظفًا حُدّثت سجلات خروجهم
+            </span>
+          </div>
+
+          <h3
+            data-en="Correcting contractor accommodation departure records"
+          >
+            تصحيح سجلات الخروج من سكن المقاول
+          </h3>
+
+          <p
+            data-en="I reviewed contractor accommodation records against site records and identified more than 80 employees whose departures had not been recorded. I updated the records using their actual departure dates."
+          >
+            راجعت سجلات سكن المقاول وطابقتها بسجلات الموقع، واكتشفت أكثر من
+            80 موظفًا غادروا السكن دون تحديث خروجهم. حدّثت السجلات وفق
+            تواريخ مغادرتهم الفعلية.
+          </p>
+
+          <details>
+            <summary data-en="My role in the case">
+              دوري في الحالة
+            </summary>
+
+            <p
+              data-en="I cross-checked employee names and departure dates between the contractor accommodation lists and site records, then updated each departure from its effective date so the records reflected actual occupancy."
+            >
+              راجعت أسماء الموظفين في كشوف السكن وسجلات الموقع للتحقق من
+              حالات الخروج وتواريخها، ثم حدّثت السجلات من تاريخ خروج كل موظف
+              حتى تعكس بيانات السكن الوضع الفعلي.
+            </p>
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECT GALLERY -->
+
+    <section class="wrap" id="projects">
+      <div class="section-heading">
+        <h2 data-en="Projects across my experience">
+          مشاريع امتدت إليها خبرتي
+        </h2>
+
+        <p
+          data-en="Supported employee matters and HR operations across multi-site project teams."
+        >
+          دعمت شؤون الموظفين وعمليات الموارد البشرية ضمن فرق مشاريع متعددة.
+        </p>
+      </div>
+
+      <div class="project-gallery">
+
+        <figure class="project-card">
+          <img
+            src="assets/projects/kafd.jpg"
+            width="980"
+            height="745"
+            loading="lazy"
+            alt="مركز الملك عبدالله المالي · لقطة للمشروع"
+            data-alt-en="King Abdullah Financial District · Project photograph"
+          >
+
+          <figcaption>
+            <h3 data-en="King Abdullah Financial District">
+              مركز الملك عبدالله المالي
+            </h3>
+
+            <small data-en="KAFD · Riyadh">
+              كافد · الرياض
+            </small>
+
+            <small data-en="Project photograph">
+              لقطة للمشروع
+            </small>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img
+            src="assets/projects/amaala.jpg"
+            width="980"
+            height="551"
+            loading="lazy"
+            alt="أمالا · تصوّر معماري للمشروع"
+            data-alt-en="AMAALA · Architectural visualization"
+          >
+
+          <figcaption>
+            <h3 data-en="AMAALA">أمالا</h3>
+
+            <small data-en="Red Sea · Tabuk">
+              البحر الأحمر · تبوك
+            </small>
+
+            <small data-en="Architectural visualization">
+              تصوّر معماري للمشروع
+            </small>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img
+            src="assets/projects/aqua.jpg"
+            width="1000"
+            height="1000"
+            loading="lazy"
+            alt="أكوا رافلز · تصوّر معماري للمشروع"
+            data-alt-en="Aqua Raffles · Architectural visualization"
+          >
+
+          <figcaption>
+            <h3 data-en="Aqua Raffles">
+              أكوا رافلز
+            </h3>
+
+            <small data-en="Jeddah">
+              جدة
+            </small>
+
+            <small data-en="Architectural visualization">
+              تصوّر معماري للمشروع
+            </small>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img
+            src="assets/projects/kfsh-jeddah.jpg"
+            width="933"
+            height="581"
+            loading="lazy"
+            alt="مشروع مستشفى الملك فيصل التخصصي الجديد شمال جدة · تصوّر معماري"
+            data-alt-en="New King Faisal Specialist Hospital in north Jeddah · Architectural visualization"
+          >
+
+          <figcaption>
+            <h3 data-en="King Faisal Specialist Hospital">
+              مستشفى الملك فيصل التخصصي
+            </h3>
+
+            <small data-en="New project · North Jeddah">
+              المشروع الجديد · شمال جدة
+            </small>
+
+            <small data-en="Architectural visualization">
+              تصوّر معماري للمشروع
+            </small>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img
+            src="assets/projects/jazan-airport.jpg"
+            width="1136"
+            height="639"
+            loading="lazy"
+            alt="مطار جازان الدولي الجديد · تصوّر معماري للمشروع"
+            data-alt-en="New Jazan International Airport · Architectural visualization"
+          >
+
+          <figcaption>
+            <h3 data-en="Jazan International Airport">
+              مطار جازان الدولي
+            </h3>
+
+            <small data-en="New project · Jazan">
+              المشروع الجديد · جازان
+            </small>
+
+            <small data-en="Architectural visualization">
+              تصوّر معماري للمشروع
+            </small>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- HR TOOLS -->
+
+    <section class="wrap" id="tools">
+      <div class="section-heading">
+        <h2 data-en="HR tools I built">
+          أدوات طوّرتها
+        </h2>
+
+        <p
+          data-en="Tools for organizing employee data and following up on renewal deadlines."
+        >
+          أدوات لتنظيم بيانات الموظفين وتسهيل متابعة مواعيد التجديد.
+        </p>
+      </div>
+
+      <div class="two-col">
+
+        <article class="card tool">
+          <span class="label" lang="en">
+            Microsoft Excel
+          </span>
+
+          <h3 data-en="HR operations dashboard">
+            لوحة متابعة عمليات الموارد البشرية
+          </h3>
+
+          <p
+            data-en="An Excel dashboard linking employee records to their projects and employment status. Headcounts, project allocation and Saudization indicators update as records change. It brings together upcoming contract and Iqama expiries, missing data and occupation-based indicators so follow-up cases can be identified in one view."
+          >
+            لوحة Excel تربط بيانات الموظفين بمشاريعهم وحالتهم الوظيفية،
+            وتحدّث الأعداد والتوزيع ونسب التوطين تلقائيًا عند تعديل السجلات.
+            تجمع العقود والإقامات القريبة من الانتهاء والبيانات الناقصة
+            ومؤشرات التوطين حسب المهن، لتحديد الحالات التي تحتاج إجراء
+            ومتابعتها من شاشة واحدة.
+          </p>
+
+          <figure class="preview">
+            <img
+              src="assets/hr-dashboard.png"
+              width="1748"
+              height="1562"
+              loading="lazy"
+              alt="معاينة لوحة مؤشرات الموارد البشرية"
+              data-alt-en="HR dashboard preview"
+            >
+          </figure>
+
+          <p
+            class="note"
+            data-en="The demo uses fictional employee records."
+          >
+            النموذج التوضيحي يستخدم بيانات موظفين افتراضية.
+          </p>
+
+          <div class="buttons">
+            <a
+              class="btn primary"
+              href="assets/HR-Dashboard-Demo.xlsx"
+              data-file="assets/HR-Dashboard-Demo.xlsx"
+              download="HR-Dashboard-Demo.xlsx"
+              data-en="Download Excel demo"
+            >
+              تحميل نموذج Excel
+            </a>
+
+            <a
+              class="btn"
+              href="assets/hr-dashboard.png"
+              data-file="assets/hr-dashboard.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="Enlarge preview"
+            >
+              تكبير المعاينة
+            </a>
+          </div>
+        </article>
+
+        <article class="card tool">
+          <span class="label" lang="en">
+            Excel + Power Automate
+          </span>
+
+          <h3 data-en="Daily Iqama expiry alerts">
+            تنبيهات يومية لانتهاء الإقامات
+          </h3>
+
+          <p
+            data-en="An automated flow reads expiry dates from Excel, identifies records needing follow-up and emails a daily reminder report."
+          >
+            يقرأ المسار تواريخ الانتهاء من Excel، ويحدد السجلات التي تحتاج
+            متابعة، ثم يرسل تقريرًا يوميًا بالبريد.
+          </p>
+
+          <ol
+            class="flow"
+            aria-label="مراحل الأتمتة"
+            data-aria-en="Automation stages"
+          >
+            <li>
+              <strong lang="en">Excel</strong>
+
+              <span data-en="Employee expiry dates">
+                تواريخ انتهاء الإقامات
+              </span>
+            </li>
+
+            <li>
+              <strong lang="en">Power Automate</strong>
+
+              <span data-en="Check the reminder window">
+                تحديد مواعيد التنبيه
+              </span>
+            </li>
+
+            <li>
+              <strong data-en="Email">
+                البريد الإلكتروني
+              </strong>
+
+              <span data-en="Daily follow-up report">
+                تقرير المتابعة اليومي
+              </span>
+            </li>
+          </ol>
+
+          <details class="recording-demo">
+            <summary data-en="Play the automation recording">
+              عرض تسجيل الأتمتة
+            </summary>
+
+            <img
+              class="recording"
+              data-motion-image="assets/iqama-automation.gif"
+              width="1916"
+              height="855"
+              alt="تسجيل لمسار تنبيهات الإقامات"
+              data-alt-en="Iqama reminder flow recording"
+            >
+          </details>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EMPLOYEE LIFECYCLE -->
+
+    <section class="wrap" id="journey">
+      <div class="section-heading">
+        <h2 data-en="The employee lifecycle">
+          رحلة الموظف
+        </h2>
+
+        <p
+          data-en="Supporting the employee journey from onboarding to offboarding."
+        >
+          أتابع رحلة الموظف من التهيئة والمباشرة إلى إنهاء الخدمة وإقفال ملفه.
+        </p>
+      </div>
+
+      <div class="lifecycle-layout">
+
+        <div class="orbit-stage">
+          <div class="orbit" aria-hidden="true">
+            <div class="orbit-ring">
+
+              <div class="orbit-node" style="--angle:-90deg">
+                <span data-en="Onboarding">المباشرة</span>
+              </div>
+
+              <div class="orbit-node" style="--angle:-30deg">
+                <span data-en="Contracts">العقود</span>
+              </div>
+
+              <div class="orbit-node" style="--angle:30deg">
+                <span data-en="Payroll">الرواتب</span>
+              </div>
+
+              <div class="orbit-node" style="--angle:90deg">
+                <span data-en="Relations">العلاقات</span>
+              </div>
+
+              <div class="orbit-node" style="--angle:150deg">
+                <span data-en="Renewals">التجديدات</span>
+              </div>
+
+              <div class="orbit-node" style="--angle:210deg">
+                <span data-en="Offboarding">إنهاء الخدمة</span>
+              </div>
+
+            </div>
+
+            <div class="orbit-center">
+              <strong lang="en">BA</strong>
+            </div>
+          </div>
+        </div>
+
+        <ul class="lifecycle-list">
+          <li>
+            <h3 data-en="Onboarding">
+              التهيئة والمباشرة
+            </h3>
+
+            <p
+              data-en="Coordinate arrivals, medical checks, accommodation and joining requirements."
+            >
+              تنسيق الاستقبال والفحص الطبي والسكن واستكمال متطلبات المباشرة.
+            </p>
+          </li>
+
+          <li>
+            <h3 data-en="Contracts &amp; records">
+              العقود والملفات
+            </h3>
+
+            <p
+              data-en="Prepare and document contracts, complete personnel files and maintain employee records."
+            >
+              إعداد العقود وتوثيقها، واستكمال ملفات الموظفين وتحديث بياناتهم.
+            </p>
+          </li>
+
+          <li>
+            <h3 data-en="Attendance &amp; payroll">
+              الحضور والرواتب
+            </h3>
+
+            <p
+              data-en="Follow up on attendance and leave, and coordinate payroll inputs."
+            >
+              متابعة الحضور والإجازات والتنسيق على متغيرات الرواتب.
+            </p>
+          </li>
+
+          <li>
+            <h3 data-en="Employee relations">
+              علاقات الموظفين
+            </h3>
+
+            <p
+              data-en="Handle employee concerns, support investigations and follow up on employee needs."
+            >
+              معالجة الشكاوى ودعم التحقيقات ومتابعة احتياجات الموظفين.
+            </p>
+          </li>
+
+          <li>
+            <h3 data-en="Renewals &amp; transfers">
+              التجديدات والتنقلات
+            </h3>
+
+            <p
+              data-en="Follow up on contract and Iqama renewals and employee transfers between projects."
+            >
+              متابعة تجديد العقود والإقامات ونقل الموظفين بين المشاريع.
+            </p>
+          </li>
+
+          <li>
+            <h3 data-en="Offboarding">
+              إنهاء الخدمة
+            </h3>
+
+            <p
+              data-en="Coordinate clearance, asset handover and final settlements, and close employee records."
+            >
+              تنسيق إخلاء الطرف وتسليم العهد والتسويات وتحديث السجلات.
+            </p>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+
+    <section class="wrap" id="experience">
+      <div class="experience-layout">
+
+        <div class="section-heading">
+          <h2 data-en="Professional experience">
+            من الميدان إلى الموارد البشرية
+          </h2>
+
+          <p
+            data-en="Site operations experience shaped how I work with project teams and handle employee needs."
+          >
+            خبرتي الميدانية ساعدتني في فهم احتياجات فرق المشاريع والتعامل
+            مع شؤون الموظفين.
+          </p>
+
+          <div class="skills">
+            <span data-en="HR Operations">
+              عمليات الموارد البشرية
+            </span>
+
+            <span data-en="Employee Relations">
+              علاقات الموظفين
+            </span>
+
+            <span data-en="Government Relations">
+              العلاقات الحكومية
+            </span>
+
+            <span lang="en">Excel</span>
+            <span lang="en">Power Automate</span>
+          </div>
+        </div>
+
+        <div class="timeline">
+
+          <article class="job">
+            <span
+              class="date"
+              data-en="May 2025 – 2026"
+            >
+              مايو 2025 – 2026
+            </span>
+
+            <h3 data-en="Cladtech International">
+              كلادتك إنترناشيونال
+            </h3>
+
+            <p
+              class="position"
+              data-en="Public Relations Officer · HR Operations"
+            >
+              مسؤول علاقات عامة · عمليات الموارد البشرية
+            </p>
+
+            <p
+              data-en="Supported more than 300 employees across six projects. Processed 250+ contracts and renewals via Qiwa, supported employee relations and investigations, and followed up on Saudization and government transactions. Coordinated housing and access requirements for supplier workers."
+            >
+              تابعت شؤون أكثر من 300 موظف عبر ستة مشاريع، وأكثر من 250 عقدًا
+              وتجديدًا عبر قوى. شاركت في معالجة شكاوى الموظفين والتحقيقات
+              ومتابعة التوطين والمعاملات الحكومية، ونسّقت السكن وتصاريح
+              عمالة الموردين.
+            </p>
+          </article>
+
+          <article class="job">
+            <span
+              class="date"
+              data-en="September 2022 – May 2025"
+            >
+              سبتمبر 2022 – مايو 2025
+            </span>
+
+            <h3 data-en="Reem Emirates Aluminium">
+              ريم الإمارات للألمنيوم
+            </h3>
+
+            <p
+              class="position"
+              data-en="HR Administrative Assistant · KAFD &amp; AMAALA"
+            >
+              مساعد إداري موارد بشرية · كافد وأمالا
+            </p>
+
+            <p
+              data-en="Supported project HR operations, maintained over 200 personnel files, and coordinated onboarding, medical examinations and housing arrangements. Contributed to employee complaint resolution and investigations."
+            >
+              دعمت عمليات الموارد البشرية بالمشاريع، وتابعت أكثر من 200 ملف
+              موظف. نسّقت إجراءات المباشرة والفحوصات الطبية والسكن، وشاركت
+              في معالجة شكاوى الموظفين والتحقيقات.
+            </p>
+          </article>
+
+          <article class="job">
+            <span
+              class="date"
+              data-en="March 2020 – September 2022"
+            >
+              مارس 2020 – سبتمبر 2022
+            </span>
+
+            <h3 data-en="Al-Kabeeshi Trading &amp; General Contracting">
+              الكبيشي للتجارة والمقاولات العامة
+            </h3>
+
+            <p class="position" data-en="Site Supervisor">
+              مشرف موقع
+            </p>
+
+            <p
+              data-en="Supervised daily work allocation and coordinated workers and equipment at a block and concrete facility."
+            >
+              أشرفت على توزيع المهام اليومية وتنسيق العمالة والمعدات
+              في موقع البلوك والخرسانة.
+            </p>
+          </article>
+
+          <article class="job">
+            <span
+              class="date"
+              data-en="January 2018 – April 2019"
+            >
+              يناير 2018 – أبريل 2019
+            </span>
+
+            <h3 data-en="Gulf Stevedoring Contracting">
+              الخليج للتفريغ والمقاولات
+            </h3>
+
+            <p
+              class="position"
+              data-en="Equipment Operator · Jeddah Islamic Port"
+            >
+              مشغّل معدات · ميناء جدة الإسلامي
+            </p>
+
+            <p
+              data-en="Operated terminal tractor equipment at the Northern Container Terminal and conducted routine equipment checks."
+            >
+              شغّلت معدات سحب المقطورات بمحطة الحاويات الشمالية،
+              وتابعت الفحوصات الدورية للمعدات.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION AND CERTIFICATES -->
+
+    <section class="wrap" id="credentials">
+      <div class="section-heading">
+        <h2 data-en="Education &amp; credentials">
+          المؤهلات والشهادات
+        </h2>
+      </div>
+
+      <div class="qualifications">
+        <article class="qualification">
+          <h3 lang="en">CIPD Level 5</h3>
+
+          <p data-en="People Management · Avado · In progress">
+            إدارة الأفراد · Avado · قيد الدراسة
+          </p>
+        </article>
+
+        <article class="qualification">
+          <h3 data-en="Diploma in Ports Operations &amp; Management">
+            دبلوم عمليات وإدارة الموانئ
+          </h3>
+
+          <p data-en="Arab Academy for Maritime Studies · 2017">
+            الأكاديمية العربية للدراسات البحرية · 2017
+          </p>
+        </article>
+      </div>
+
+      <div class="documents">
+
+        <article class="certificate">
+          <div>
+            <h3 data-en="Ports Operations &amp; Management">
+              دبلوم عمليات وإدارة الموانئ
+            </h3>
+
+            <small data-en="Diploma · 2017">
+              المؤهل العلمي · 2017
+            </small>
+          </div>
+
+          <a
+            class="btn small"
+            href="assets/certificates/Ports_Diploma_Redacted.pdf"
+            data-file="assets/certificates/Ports_Diploma_Redacted.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="View PDF"
+          >
+            عرض PDF
+          </a>
+        </article>
+
+        <article class="certificate">
+          <div>
+            <h3 data-en="Port Equipment Operations">
+              التدريب على تشغيل معدات الميناء
+            </h3>
+
+            <small data-en="Gulf Stevedoring Contracting">
+              الخليج للتفريغ والمقاولات
+            </small>
+          </div>
+
+          <a
+            class="btn small"
+            href="assets/certificates/Port_Training_Certificate.pdf"
+            data-file="assets/certificates/Port_Training_Certificate.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="View PDF"
+          >
+            عرض PDF
+          </a>
+        </article>
+
+        <article class="certificate">
+          <div>
+            <h3 data-en="Human Resources Management">
+              إدارة الموارد البشرية
+            </h3>
+
+            <small data-en="Naho Al-Najah · 120 hours">
+              نحو النجاح · 120 ساعة
+            </small>
+          </div>
+
+          <a
+            class="btn small"
+            href="assets/certificates/HR_Management_120h_Redacted.pdf"
+            data-file="assets/certificates/HR_Management_120h_Redacted.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="View PDF"
+          >
+            عرض PDF
+          </a>
+        </article>
+
+        <article class="certificate">
+          <div>
+            <h3 data-en="CBP Modern HR Management">
+              الإدارة الحديثة للموارد البشرية CBP
+            </h3>
+
+            <small data-en="Dar Al-Ruaa · 25 hours">
+              دار الرؤيا · 25 ساعة
+            </small>
+          </div>
+
+          <a
+            class="btn small"
+            href="assets/certificates/CBP_Modern_HR_Redacted.pdf"
+            data-file="assets/certificates/CBP_Modern_HR_Redacted.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="View PDF"
+          >
+            عرض PDF
+          </a>
+        </article>
+
+        <article class="certificate">
+          <div>
+            <h3 data-en="Reem Emirates Experience Certificate">
+              شهادة خبرة ريم الإمارات
+            </h3>
+
+            <small data-en="Employment certificate">
+              شهادة خبرة عملية
+            </small>
+          </div>
+
+          <a
+            class="btn small"
+            href="assets/certificates/Reem_Emirates_Experience_Redacted.pdf"
+            data-file="assets/certificates/Reem_Emirates_Experience_Redacted.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="View PDF"
+          >
+            عرض PDF
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="wrap" id="contact">
+      <div class="contact-card">
+        <div>
+          <h2 data-en="Let's connect">
+            خلّنا نتواصل
+          </h2>
+
+          <p
+            data-en="Open to opportunities in HR Operations, Employee Relations and Government Relations."
+          >
+            أرحب بالفرص في عمليات الموارد البشرية وعلاقات الموظفين
+            والعلاقات الحكومية.
+          </p>
+
+          <a
+            class="contact-email"
+            dir="ltr"
+            href="mailto:baassam.hr@gmail.com"
+          >
+            baassam.hr@gmail.com
+          </a>
+        </div>
+
+        <div class="buttons">
+          <a
+            class="btn primary"
+            href="mailto:baassam.hr@gmail.com"
+            data-en="Email me"
+          >
+            البريد الإلكتروني
+          </a>
+
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/bassam-almalki-hr"
+            target="_blank"
+            rel="noopener noreferrer"
+            lang="en"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            class="btn"
+            href="https://wa.me/966553392113"
+            target="_blank"
+            rel="noopener noreferrer"
+            lang="en"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer data-en="Bassam Ali Almalki · Saudi Arabia · 2026">
+    بسام المالكي · المملكة العربية السعودية · 2026
+  </footer>
+
+  <noscript>
+    <p>
+      لتفعيل اللغة الإنجليزية، فعّل JavaScript في المتصفح.
+    </p>
+  </noscript>
+
+  <script>
+    "use strict";
+
+    /* DIRECT FILE LINKS */
+
+    function bindFileLinks() {
+      document.querySelectorAll("[data-file]").forEach(link => {
+        link.href = link.dataset.file;
+      });
+    }
+
+    /* TYPEWRITER */
+
+    const motionPreference = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
+
+    let motionPaused = motionPreference.matches;
+    let typingTimer = null;
+    let fullRole = "";
+
+    function typeRole(text) {
+      clearTimeout(typingTimer);
+
+      fullRole = text;
+
+      const target = document.getElementById("typed-role");
+
+      if (motionPaused) {
+        target.textContent = text;
+        return;
+      }
+
+      let index = 0;
+
+      target.textContent = "";
+
+      function writeCharacter() {
+        index += 1;
+
+        target.textContent = text.slice(0, index);
+
+        if (index < text.length) {
+          typingTimer = setTimeout(writeCharacter, 58);
+        }
+      }
+
+      writeCharacter();
+    }
+
+    motionPreference.addEventListener("change", event => {
+      motionPaused = event.matches;
+      typeRole(fullRole);
+    });
+
+    /* SEAMLESS PROJECT STRIP */
+
+    const originalTicker = document.querySelector(".ticker-group");
+
+    const repeatedTicker = originalTicker.cloneNode(true);
+
+    repeatedTicker.setAttribute("aria-hidden", "true");
+
+    originalTicker.parentElement.append(repeatedTicker);
+
+    /* BILINGUAL CONTENT */
+
+    const bilingualElements = Array.from(
+      document.querySelectorAll("[data-en]")
+    );
+
+    const arabicText = new Map(
+      bilingualElements.map(element => [
+        element,
+        element.textContent
+      ])
+    );
+
+    const altElements = Array.from(
+      document.querySelectorAll("[data-alt-en]")
+    );
+
+    const arabicAlt = new Map(
+      altElements.map(element => [
+        element,
+        element.alt
+      ])
+    );
+
+    const ariaElements = Array.from(
+      document.querySelectorAll("[data-aria-en]")
+    );
+
+    const arabicAria = new Map(
+      ariaElements.map(element => [
+        element,
+        element.getAttribute("aria-label")
+      ])
+    );
+
+    const languageButton = document.getElementById("language");
+
+    let currentLanguage = "ar";
+
+    function setLanguage(language) {
+      const english = language === "en";
+
+      currentLanguage = english ? "en" : "ar";
+
+      document.documentElement.lang = currentLanguage;
+      document.documentElement.dir = english ? "ltr" : "rtl";
+
+      document.title = english
+        ? "Bassam Ali Almalki | HR Operations"
+        : "بسام المالكي | عمليات الموارد البشرية";
+
+      bilingualElements.forEach(element => {
+        element.textContent = english
+          ? element.dataset.en
+          : arabicText.get(element);
+      });
+
+      altElements.forEach(element => {
+        element.alt = english
+          ? element.dataset.altEn
+          : arabicAlt.get(element);
+      });
+
+      ariaElements.forEach(element => {
+        element.setAttribute(
+          "aria-label",
+          english
+            ? element.dataset.ariaEn
+            : arabicAria.get(element)
+        );
+      });
+
+      languageButton.textContent = english ? "عربي" : "English";
+      languageButton.lang = english ? "ar" : "en";
+
+      languageButton.setAttribute(
+        "aria-label",
+        english
+          ? "التبديل إلى العربية"
+          : "Switch to English"
+      );
+
+      document.querySelectorAll("[data-cv]").forEach(link => {
+        const filename = english
+          ? "Bassam-CV-EN.pdf"
+          : "Bassam-CV-AR.pdf";
+
+        link.dataset.file = "assets/" + filename;
+        link.download = filename;
+      });
+
+      bindFileLinks();
+
+      typeRole(
+        english
+          ? "HR Operations & Employee Relations"
+          : "عمليات الموارد البشرية وعلاقات الموظفين"
+      );
+
+      try {
+        const address = new URL(location.href);
+
+        address.searchParams.set("lang", currentLanguage);
+
+        history.replaceState(
+          null,
+          "",
+          address.href
+        );
+      } catch {
+        // Some local viewers restrict history changes.
+      }
+    }
+
+    languageButton.addEventListener("click", () => {
+      setLanguage(
+        currentLanguage === "ar" ? "en" : "ar"
+      );
+    });
+
+    /* AUTOMATION RECORDING */
+
+    document.querySelectorAll(".recording-demo").forEach(details => {
+      const image = details.querySelector("[data-motion-image]");
+
+      details.addEventListener("toggle", () => {
+        if (details.open) {
+          image.src = image.dataset.motionImage;
+        } else {
+          image.removeAttribute("src");
+        }
+      });
+    });
+
+    /* INITIAL LANGUAGE */
+
+    const requestedLanguage = new URL(
+      location.href
+    ).searchParams.get("lang");
+
+    setLanguage(
+      requestedLanguage === "en" ? "en" : "ar"
+    );
+  </script>
+</body>
+</html>
